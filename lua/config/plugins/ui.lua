@@ -46,6 +46,7 @@ return {
 			{ '<leader>fh', '<cmd>Telescope help_tags<cr>', desc = 'Fuzzy search in helptags with Telescope.' },
 			{ '<leader>fs', '<cmd>Telescope grep_string<cr>', desc = 'Fuzzy search for word under the cursor with Telescope.' },
 			{ '<leader>fr', '<cmd>Telescope resume<cr>', noremap = true, silent = true, desc = 'Resume last search in Telescope.' },
+			{ '<leader>fn', '<cmd>Telescope notify<cr>', desc = 'Search notify messages.' },
 			-- { '<leader>ff', function () require('telescope.builtin').find_files({ hidden = true, no_ignore = true }) end, desc = 'Find all files' }
 		}
 	},
