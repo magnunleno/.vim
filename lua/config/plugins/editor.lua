@@ -31,4 +31,20 @@ return {
 			-- vim.g.AutoPairsMapSpace = 1
 		end,
 	},
+
+	{ -- Better way to close buffers
+		-- replacing 'vim-scripts/bufkill.vim'?
+		'ojroques/nvim-bufdel',
+		config = function()
+			require('bufdel').setup({
+				quit = false,
+			})
+			vim.api.nvim_create_user_command(
+				'BD',
+				function (opts) vim.cmd('BufDel' .. (opts.bang and '!' or '')) end,
+				{ bang = true }
+			)
+			vim.keymap.set('n', '<leader><BS>', '<cmd>BufDel<CR>', { desc = 'Delete buffer' })
+		end,
+	},
 }
