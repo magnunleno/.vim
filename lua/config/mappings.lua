@@ -8,6 +8,8 @@ map('n', '<leader>w', vim.cmd.write, { desc = 'Save file' })
 -- buffer navigation
 map('n', '<C-Tab>', vim.cmd.bnext, { desc = 'Next buffer' })
 map('n', '<C-S-Tab>', vim.cmd.bprevious, { desc = 'Previews buffer' })
+map('n', '<leader><', vim.cmd.bnext, { desc = 'Next buffer' })
+map('n', '<leader>>', vim.cmd.bprevious, { desc = 'Previews buffer' })
 map('n', '<C-0>', function () vim.cmd.buffer('#') end, { desc = 'Jump to last buffer' })
 
 -- tab navigation
