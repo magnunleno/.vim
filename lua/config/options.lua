@@ -24,10 +24,10 @@ opt.splitright = true              -- Abre splits verticais à direita
 opt.splitbelow = true              -- Abre splits horizontais abaixo
 
 -- Formatting
-vim.opt.formatoptions:remove('o')  -- Remove appending of comment when press o or O
-vim.opt.formatoptions:append('n')  -- Adds numbered lists formatting
-vim.opt.formatoptions:append('1')  -- Don't break a line after a one-letter word
-vim.opt.formatoptions:append('j')  -- Remove a comment leader when joining lines
+opt.formatoptions:remove('o')  -- Remove appending of comment when press o or O
+opt.formatoptions:append('n')  -- Adds numbered lists formatting
+opt.formatoptions:append('1')  -- Don't break a line after a one-letter word
+opt.formatoptions:append('j')  -- Remove a comment leader when joining lines
 
 -- Folding setup
 -- vim.o.foldmethod = 'expr'
