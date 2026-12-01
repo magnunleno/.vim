@@ -47,6 +47,26 @@ map('v', '<C-j>', ":m '>+1<CR>gv=gv", { desc = 'Move block down' })
 -- Map esc to exit insert mode in terminal
 map('t', '<Esc>', '<C-\\><C-n>', { desc = 'Exit insert mode in terminal' })
 
+-- Shows diagnostics under the cursor
+map('n', '<leader>gl', function () vim.diagnostic.open_float({ border = 'rounded' }) end, {
+  desc = 'Line diagnostics'
+})
+
+-- Próximo diagnóstico
+vim.keymap.set('n', ']d', function () vim.diagnostic.jump({ count = 1, float = true }) end, {
+  desc = 'Próximo diagnóstico'
+})
+
+-- Diagnóstico anterior
+vim.keymap.set('n', '[d', function () vim.diagnostic.jump({ count = -1, float = true }) end, {
+  desc = 'Diagnóstico anterior'
+})
+
+-- Mostrar todos os diagnósticos do arquivo
+vim.keymap.set('n', '<leader>gd', function () vim.diagnostic.setqflist({ open = true }) end, {
+  desc = 'Diagnósticos do projeto'
+})
+
 -----------------------
 -- Disabled mappings --
 -----------------------
