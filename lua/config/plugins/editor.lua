@@ -1,6 +1,4 @@
 return {
-	{
-	{ -- Help us deal with surrounding delimiters
 	{ -- Help us to deal with surrounding delimiters
 		"kylechui/nvim-surround",
 		version = "^4.0.0",
@@ -22,5 +20,15 @@ return {
 		'numToStr/Comment.nvim',
 		event = 'VeryLazy',
 		opts = {}
+	},
+
+	{ -- Automatically adds closing pairs
+		'jiangmiao/auto-pairs',
+		config = function()
+			vim.g.AutoPairsFlyMode = 1
+			-- vim.g.AutoPairsMapBS = 1
+			-- vim.g.AutoPairsMapCR = 1
+			-- vim.g.AutoPairsMapSpace = 1
+		end,
 	},
 }
