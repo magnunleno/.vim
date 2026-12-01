@@ -3,6 +3,7 @@ local map = vim.keymap.set
 map('n', '<leader>/', vim.cmd.nohlsearch, { desc = 'Clear search highlight' })
 
 map('n', '<C-s>', vim.cmd.write, { desc = 'Save file' })
+map('n', '<leader>w', vim.cmd.write, { desc = 'Save file' })
 
 -- buffer navigation
 map('n', '<C-Tab>', vim.cmd.bnext, { desc = 'Next buffer' })
