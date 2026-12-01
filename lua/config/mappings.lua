@@ -12,10 +12,6 @@ map('n', '<leader><', vim.cmd.bnext, { desc = 'Next buffer' })
 map('n', '<leader>>', vim.cmd.bprevious, { desc = 'Previews buffer' })
 map('n', '<C-0>', function () vim.cmd.buffer('#') end, { desc = 'Jump to last buffer' })
 
--- tab navigation
-map('n', '<C-Tab>', vim.cmd.bnext, { desc = 'Next tab' })
-map('n', '<C-S-Tab>', vim.cmd.bprevious, { desc = 'Previews tab' })
-
 -- Spelling
 map('n', '<leader>en', ':setlocal spell! spelllang=en<CR>', { desc = 'Set spelling to English' })
 map('n', '<leader>pt', ':setlocal spell! spelllang=pt<CR>', { desc = 'Set spelling to Portiguese' })
