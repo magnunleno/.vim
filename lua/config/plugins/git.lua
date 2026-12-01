@@ -3,11 +3,13 @@ return {
 		'lewis6991/gitsigns.nvim',
 		opts = {
 			on_attach = function(bufnr)
+				-- TODO: check custom settings
 				local gs = package.loaded.gitsigns
 				local map = function(mode, l, r, desc)
 					vim.keymap.set(mode, l, r, { buffer = bufnr, desc = desc })
 				end
 
+				-- TODO: Adds more mappings
 				map('n', ']h', gs.next_hunk, 'Next hunk')
 				map('n', '[h', gs.prev_hunk, 'Preview hunk')
 			end,
