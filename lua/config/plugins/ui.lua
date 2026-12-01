@@ -96,4 +96,36 @@ return {
 			}
 		}
 	},
+
+	{ -- Sidebar tree with Git support
+		"nvim-neo-tree/neo-tree.nvim",
+		branch = "v3.x",
+		dependencies = {
+			"nvim-lua/plenary.nvim",
+			"MunifTanjim/nui.nvim",
+			"nvim-tree/nvim-web-devicons",
+		},
+		lazy = false,
+		config = {
+			sources = {
+				"filesystem",
+				"buffers",
+				"git_status",
+				"document_symbols",
+			},
+			default_component_configs = {
+				indent = {
+					with_expanders = true,
+					expander_collapsed = '',
+					expander_expanded = '',
+				},
+			},
+		},
+		keys = {
+			{ '<leader>tt', '<CMD>Neotree<CR>', desc = 'Open neo-tree.' },
+			{ '<leader>tg', '<CMD>Neotree git_status<CR>', desc = 'Open neo-tree with git source.' },
+			{ '<leader>tb', '<CMD>Neotree buffers<CR>', desc = 'Open neo-tree with buffers source.' },
+			{ '<leader>ts', '<CMD>Neotree document_symbols<CR>', desc = 'Open neo-tree with document_symbols source.' },
+		}
+	}
 }
