@@ -47,4 +47,8 @@ return {
 			vim.keymap.set('n', '<leader><BS>', '<cmd>BufDel<CR>', { desc = 'Delete buffer' })
 		end,
 	},
+
+	{ -- Opens file on the line we last edited
+		'farmergreg/vim-lastplace'
+	}
 }
