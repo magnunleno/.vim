@@ -51,6 +51,29 @@ vim.g.python_indent = {
   closed_paren_align_last_line = false
 }
 
+-- add file patters to ignore list
+opt.wildignore:append({
+	'*.bak',
+	'~*',
+	'*.swp',
+	'*.o',
+	'*.info',
+	'*.aux',
+	'*.log',
+	'*.dvi',
+	'*.bbl',
+	'*.blg',
+	'*.brf',
+	'*.cb',
+	'*.ind',
+	'*.idx',
+	'*.ilg',
+	'*.inx',
+	'*.out',
+	'*.toc',
+	'*.pyc',
+})
+
 -------------------------------------------------------------------------
 -- TODO: Check if the following settings are still valid and necessery --
 -------------------------------------------------------------------------
