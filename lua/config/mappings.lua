@@ -23,6 +23,17 @@ map('n', 'N', 'Nzzzv')
 -- Open/close folds with Space bar
 map('n', '<Space>', 'za', { desc = 'Open/close fold' })
 
+
+-- Remap clear multicursor (NeoVIM 0.13+)
+vim.keymap.set('n', '<Esc>', function()
+	local ns = vim.api.nvim_get_namespaces()['nvim.multicursor']
+	if ns and #vim.api.nvim_buf_get_extmarks(0, ns, 0, -1, {}) > 0 then
+		vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
+		return ''
+	end
+	return '<Esc>'
+end, { expr = true, desc = 'Clear multicursors or default Esc' })
+
 -- Splits navigation
 map('n', '<C-h>', '<C-w><C-h>', { desc = 'Go to the window on the left' })
 map('n', '<C-j>', '<C-w><C-j>', { desc = 'Go to the window below' })
