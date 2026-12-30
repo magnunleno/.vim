@@ -20,9 +20,6 @@ map('n', '<leader>pt', ':setlocal spell! spelllang=pt<CR>', { desc = 'Set spelli
 map('n', 'n', 'nzzzv')
 map('n', 'N', 'Nzzzv')
 
--- Don't use Ex mode, use Q for formatting
-vim.keymap.set('n', 'Q', 'gqip', { desc = 'Format paragraph' })
-
 -- Open/close folds with Space bar
 map('n', '<Space>', 'za', { desc = 'Open/close fold' })
 
