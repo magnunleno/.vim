@@ -9,9 +9,25 @@ return {
 					vim.keymap.set(mode, l, r, { buffer = bufnr, desc = desc })
 				end
 
-				-- TODO: Adds more mappings
-				map('n', ']h', gs.next_hunk, 'Next hunk')
-				map('n', '[h', gs.prev_hunk, 'Preview hunk')
+				map('n', ']h', function()
+					if vim.wo.diff then
+						vim.cmd.normal({']c', bang = true})
+					else
+						gs.nav_hunk('next')
+					end
+				end)
+
+				map('n', '[h', function()
+					if vim.wo.diff then
+						vim.cmd.normal({'[c', bang = true})
+					else
+						gs.nav_hunk('prev')
+					end
+				end)
+				map('n', '<leader>hs', gs.stage_hunk)
+				map('n', '<leader>hr', gs.reset_hunk)
+				map('n', '<leader>ph', gs.preview_hunk)
+				map('n', '<leader>pi', gs.preview_hunk_inline)
 			end,
 		},
 	},
