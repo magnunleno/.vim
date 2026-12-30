@@ -105,6 +105,7 @@ vim.lsp.config('ruff', {
 				ignore = {
 					'UP009',
 					'RUF012',
+					'UP045',
 				}
 			}
 		}
