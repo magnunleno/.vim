@@ -50,5 +50,15 @@ return {
 
 	{ -- Opens file on the line we last edited
 		'farmergreg/vim-lastplace'
+	},
+
+	{ -- highlight interesting words
+		'lfv89/vim-interestingwords',
+		event = 'VeryLazy',
+		init = function ()
+			vim.g.interestingWordsGUIColors = {
+				'#364B68', '#455A42', '#665B3D', '#68454B', '#554765', '#36565B'
+			}
+		end
 	}
 }
